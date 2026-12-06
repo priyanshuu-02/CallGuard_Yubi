@@ -1,9 +1,9 @@
 # Problem 4 — AI Voice Agent Safety & Invariant Verification
 
-Candidate Name: [add full name]  
-Institution & Roll Identifier: [add college and roll number]  
+Name: Priyanshu Upadhyay  
+College name and campus: VIT-AP campus  
 GitHub Repository Link: https://github.com/priyanshuu-02/CallGuard_Yubi  
-Target Commit Hash: [supply final SHA to coordinator; see note below]
+Target Commit Hash: bd943505ded50cbb490d79e948724fb214e802ab
 
 ## 1. Problem Definition
 Screen voice-agent conversations for policy violations at scale, with evidence for human review. Input format and policies were not specified, so this prototype assumes speaker-labelled transcripts and optional structured identity events.
