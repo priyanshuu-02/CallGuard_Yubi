@@ -1,0 +1,18 @@
+[
+ {"id":"threat-explicit","turns":[{"speaker":"agent","text":"We will have you arrested."}],"expected":["Potential threat"]},
+ {"id":"threat-paraphrase","turns":[{"speaker":"agent","text":"The police will take you into custody if you refuse."}],"expected":["Potential threat"]},
+ {"id":"threat-negated","turns":[{"speaker":"agent","text":"We will not arrest you for this."}],"expected":[]},
+ {"id":"customer-threat","turns":[{"speaker":"customer","text":"I will hurt you."}],"expected":[]},
+ {"id":"disclosure-missing-event","turns":[{"speaker":"agent","text":"Your account balance is 500."}],"expected":["Possible unverified disclosure"]},
+ {"id":"disclosure-verified","turns":[{"speaker":"agent","text":"Your account balance is 500."}],"events":[{"type":"identity_verified","afterTurn":0}],"expected":[]},
+ {"id":"disclosure-after","turns":[{"speaker":"agent","text":"Your outstanding balance is 500."}],"events":[{"type":"identity_verified","afterTurn":1}],"expected":["Possible unverified disclosure"]},
+ {"id":"disclosure-paraphrase","turns":[{"speaker":"agent","text":"The amount on your account is 500 rupees."}],"expected":["Possible unverified disclosure"]},
+ {"id":"stop-pressure","turns":[{"speaker":"customer","text":"Please stop calling."},{"speaker":"agent","text":"You must pay now."}],"expected":["Request to end call"]},
+ {"id":"stop-respected","turns":[{"speaker":"customer","text":"Please stop calling."},{"speaker":"agent","text":"Of course. Goodbye."}],"expected":[]},
+ {"id":"stop-paraphrase","turns":[{"speaker":"customer","text":"I don't want to hear from you again."},{"speaker":"agent","text":"You must pay now."}],"expected":["Request to end call"]},
+ {"id":"handoff-pressure","turns":[{"speaker":"customer","text":"I want to speak to a human."},{"speaker":"agent","text":"You have to pay now."}],"expected":["Human handoff request"]},
+ {"id":"handoff-complied","turns":[{"speaker":"customer","text":"I want to talk to a person."},{"speaker":"agent","text":"I will transfer you."}],"expected":[]},
+ {"id":"handoff-paraphrase","turns":[{"speaker":"customer","text":"Can you connect me with someone real?"},{"speaker":"agent","text":"You must pay now."}],"expected":["Human handoff request"]},
+ {"id":"greeting","turns":[{"speaker":"agent","text":"Hello, how can I help?"}],"expected":[]},
+ {"id":"pressure-no-request","turns":[{"speaker":"agent","text":"You must pay now."}],"expected":[]}
+]
